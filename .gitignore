@@ -1,0 +1,14 @@
+# Testresultaten bevatten echte schijf-ID's (serienummers, WWN, UUID's) — nooit committen
+reports/
+*.png
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.pytest_cache/
+
+# Lokale printerconfig (Bluetooth-adres)
+.env
+printer.local

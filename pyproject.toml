@@ -1,0 +1,41 @@
+[project]
+name = "ssdcheck"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = ["bleak>=0.22", "pillow>=10", "qrcode>=7"]
+
+[project.optional-dependencies]
+dev = [
+    "mypy>=1.10",
+    "pytest>=8",
+    "ruff>=0.5",
+    "types-Pillow>=10",
+    "types-qrcode>=8",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = [
+    "E",
+    "W",
+    "F",
+    "I",
+    "UP",
+    "B",
+    "SIM",
+    "C4",
+]
+ignore = [
+    "E501",
+]
+
+[tool.mypy]
+python_version = "3.11"
+warn_unused_configs = true
+ignore_missing_imports = false

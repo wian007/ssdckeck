@@ -1,0 +1,2 @@
+{"blockdevices":[{"name":"nvme0n1","tran":"nvme","mountpoints":[null],
+  "children":[{"name":"nvme0n1p2","mountpoints":["/"]}]}]}

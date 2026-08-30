@@ -1,0 +1,2 @@
+{"blockdevices":[{"name":"sda","tran":"usb","mountpoints":[null],
+  "children":[{"name":"sda1","mountpoints":[null]}]}]}

@@ -1,0 +1,14 @@
+{
+  "model_name": "Kingston A400 120GB",
+  "serial_number": "FAILED999",
+  "wwn": null,
+  "user_capacity": {"bytes": 120034123776},
+  "smart_status": {"passed": false},
+  "power_on_time": {"hours": 32000},
+  "ata_smart_attributes": {"table": [
+    {"id": 5,   "name": "Reallocated_Sector_Ct", "raw": {"value": 240}},
+    {"id": 197, "name": "Current_Pending_Sector", "raw": {"value": 16}},
+    {"id": 198, "name": "Offline_Uncorrectable",  "raw": {"value": 12}},
+    {"id": 231, "name": "SSD_Life_Left",          "raw": {"value": 4}}
+  ]}
+}

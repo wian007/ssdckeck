@@ -1,0 +1,14 @@
+{
+  "model_name": "Samsung SSD 860 EVO 500GB",
+  "serial_number": "S3Z1NB0K123456",
+  "wwn": {"naa": 5, "oui": 9528, "id": 123456789},
+  "user_capacity": {"bytes": 500107862016},
+  "smart_status": {"passed": true},
+  "power_on_time": {"hours": 1200},
+  "ata_smart_attributes": {"table": [
+    {"id": 5,   "name": "Reallocated_Sector_Ct", "raw": {"value": 0}},
+    {"id": 197, "name": "Current_Pending_Sector", "raw": {"value": 0}},
+    {"id": 198, "name": "Offline_Uncorrectable",  "raw": {"value": 0}},
+    {"id": 231, "name": "SSD_Life_Left",          "raw": {"value": 97}}
+  ]}
+}
